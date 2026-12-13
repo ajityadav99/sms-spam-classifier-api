@@ -1,0 +1,35 @@
+{
+  "selected_model": "linear_svm",
+  "cv": {
+    "naive_bayes": {
+      "average_precision": 0.9812,
+      "f1": 0.9608,
+      "precision": 0.9776,
+      "recall": 0.9448
+    },
+    "logistic_regression": {
+      "average_precision": 0.9872,
+      "f1": 0.9589,
+      "precision": 0.9824,
+      "recall": 0.9365
+    },
+    "linear_svm": {
+      "average_precision": 0.9881,
+      "f1": 0.958,
+      "precision": 0.9825,
+      "recall": 0.9348
+    }
+  },
+  "test": {
+    "average_precision": 0.9882,
+    "precision_spam": 1.0,
+    "recall_spam": 0.9597,
+    "f1_spam": 0.9795,
+    "false_positives": 0,
+    "false_negatives": 6,
+    "n_ham_test": 966,
+    "n_spam_test": 149
+  },
+  "n_train": 4459,
+  "n_test": 1115
+}
